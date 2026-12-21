@@ -22,6 +22,9 @@ En desarrollo. Todavía no hay una versión utilizable.
 
 Las imágenes de prueba de periódicos no se incluyen en el repositorio.
 
+## Uso de IA para el desarrollo del proyecto
+Uso Claude como apoyo de consulta durante el desarrollo del programa. No le pido que escriba código. Me ayuda a elegir herramientas, a entender conceptos, a planear la estructura del proyecto y el orden de trabajo, a explicar comandos de Git y de la terminal de Windows, y a revisar salidas que yo le pego, como estados de Git, diferencias entre archivos y archivos de configuración. Las decisiones de diseño y todo el código y los comandos que se ejecutan son míos. Claude no tiene acceso a mi computadora ni a GitHub: solo ve lo que pego en la conversación.
+
 ## Licencia
 
 Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo LICENSE.
